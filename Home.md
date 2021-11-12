@@ -8,3 +8,4 @@
 7. [SubDags x TaskGroup](./7.-SubDags-x-TaskGroup)
 8. [XCOM](./8.-XCOM)
 9. [Choose Task and Trigger Rules](./9.-Choose-Task-and-Trigger-Rules)
+10. [Install Spark with Airflow](./10.-Install-Spark-with-Airflow)
