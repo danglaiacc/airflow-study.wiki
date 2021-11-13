@@ -20,5 +20,5 @@
 Sử dụng config ở file **\*.py** `.config('spark.jars.packages','org.mongodb.spark:mongo-spark-connector_2.12:3.0.1')` là không được.    
 Edit file **/spark/conf/spark-defaults.conf** > `spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.12:3.0.1`
 ## SparkException: Cluster deploy mode is not compatible with master "local"
-- Kiểm tra đã `export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64` chưa bằng lệnh `echo $JAVA_HOME`
+- Kiểm tra đã `echo "export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64" >> ~/.bashrc` chưa bằng lệnh `echo $JAVA_HOME`
 - Chạy bằng lệnh: `spark-submit --master spark:8080 --name arrow-spark dep303_asm2.py`
