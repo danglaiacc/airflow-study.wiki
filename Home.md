@@ -1,13 +1,13 @@
 # Airflow study
-1. [Install Airflow 2.1.0](./1.-Install-Airflow)
-2. [Airflow CLI](./2.-Airflow-CLI)
-3. [Example Data Pipeline](./3.-Example-Data-Pipeline)
-4. [Parallel DAGs](./4.-Parallel-DAGs)
-5. [Use Celery Executor](./5.-Use-Celery-Executor)
-6. [Concurrency Params](./6.-Concurrency-Params)
-7. [SubDags x TaskGroup](./7.-SubDags-x-TaskGroup)
-8. [XCOM](./8.-XCOM)
-9. [Choose Task and Trigger Rules](./9.-Choose-Task-and-Trigger-Rules)
+1. [Install Airflow 2.1.0](./01.-Install-Airflow)
+2. [Airflow CLI](./02.-Airflow-CLI)
+3. [Example Data Pipeline](./03.-Example-Data-Pipeline)
+4. [Parallel DAGs](./04.-Parallel-DAGs)
+5. [Use Celery Executor](./05.-Use-Celery-Executor)
+6. [Concurrency Params](./06.-Concurrency-Params)
+7. [SubDags x TaskGroup](./07.-SubDags-x-TaskGroup)
+8. [XCOM](./08.-XCOM)
+9. [Choose Task and Trigger Rules](./09.-Choose-Task-and-Trigger-Rules)
 10. [Install Spark with Airflow](./10.-Install-Spark-with-Airflow)
 
 # Lỗi
@@ -16,6 +16,6 @@
 - Kiểm tra lại file *.ova
 - Kiểm tra lại phiên bản airflow từ [link](https://gist.github.com/marclamberti/742efaef5b2d94f44666b0aec020be7c)
 ## Failed to find data source: com.mongodb.spark.sql.DefaultSource
-> Spark không thể tìm thấy thư viện kết nối mongodb
+*Spark không thể tìm thấy thư viện kết nối mongodb*<br/>
 Sử dụng config ở file **\*.py** `.config('spark.jars.packages','org.mongodb.spark:mongo-spark-connector_2.12:3.0.1')` là không được.    
 Edit file **/spark/conf/spark-defaults.conf** > `spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.12:3.0.1`
