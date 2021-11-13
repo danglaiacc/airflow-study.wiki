@@ -9,3 +9,13 @@
 8. [XCOM](./8.-XCOM)
 9. [Choose Task and Trigger Rules](./9.-Choose-Task-and-Trigger-Rules)
 10. [Install Spark with Airflow](./10.-Install-Spark-with-Airflow)
+
+# Lỗi
+
+## Không thể chạy airflow celery worker
+- Kiểm tra lại file *.ova
+- Kiểm tra lại phiên bản airflow từ [link](https://gist.github.com/marclamberti/742efaef5b2d94f44666b0aec020be7c)
+## Failed to find data source: com.mongodb.spark.sql.DefaultSource
+> Spark không thể tìm thấy thư viện kết nối mongodb
+Sử dụng config ở file **\*.py** `.config('spark.jars.packages','org.mongodb.spark:mongo-spark-connector_2.12:3.0.1')` là không được.    
+Edit file **/spark/conf/spark-defaults.conf** > `spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.12:3.0.1`
