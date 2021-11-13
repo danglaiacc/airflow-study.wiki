@@ -19,3 +19,4 @@
 *Spark không thể tìm thấy thư viện kết nối mongodb*<br/>
 Sử dụng config ở file **\*.py** `.config('spark.jars.packages','org.mongodb.spark:mongo-spark-connector_2.12:3.0.1')` là không được.    
 Edit file **/spark/conf/spark-defaults.conf** > `spark.jars.packages org.mongodb.spark:mongo-spark-connector_2.12:3.0.1`
+## SparkException: Cluster deploy mode is not compatible with master "local"
